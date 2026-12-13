@@ -1,0 +1,28 @@
+KNOWLEDGE BASE SOURCES
+======================
+Keep this file updated: one entry per PDF in data/.
+
+1. early_signs_stages.pdf
+   Title   : 10 Warning Signs of Alzheimer's Worksheet (TS-0066, updated April 2023)
+   Author  : Alzheimer's Association
+   Link    : https://www.alz.org/10signs
+   Covers  : warning signs, typical age-related changes, what to do next
+
+2. reducing_the_Risk_of_Cognitive_Decline_and_Dementia.pdf
+   Title   : Reducing the Risk of Cognitive Decline and Dementia: WHO Recommendations
+   Authors : Chowdhary N. et al. (Frontiers in Neurology, 12:765584, January 2022)
+   DOI     : 10.3389/fneur.2021.765584
+   License : CC BY (open access)
+   Covers  : dementia burden, risk-reduction recommendations, policy actions
+
+3. caregiver_guide.pdf
+   Title   : Caregiver Guide
+   Author  : ...
+   Link    : ...
+   Covers  : ... (e.g. definition / stages of Alzheimer's)
+
+4. understanding_alzheimers.pdf
+   Title   : Understanding Alzheimers
+   Author  : ...
+   Link    : ...
+   Covers  : ... (e.g. care and support for caregivers)
