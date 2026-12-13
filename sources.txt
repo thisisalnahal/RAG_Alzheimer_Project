@@ -17,12 +17,12 @@ Keep this file updated: one entry per PDF in data/.
 
 3. caregiver_guide.pdf
    Title   : Caregiver Guide
-   Author  : ...
-   Link    : ...
-   Covers  : ... (e.g. definition / stages of Alzheimer's)
+   Author  : NIH Publication No. 23-AG-8040
+   Links   : www.nia.nih.gov/alzheimers
+   Covers  : Caring for a Person With Alzheimer’s Disease
 
 4. understanding_alzheimers.pdf
    Title   : Understanding Alzheimers
-   Author  : ...
-   Link    : ...
-   Covers  : ... (e.g. care and support for caregivers)
+   Author  : NIH Publication No. 23-AG -5441 
+   Links   : www.nia.nih.gov/alzheimers
+   Covers  : Understanding  Alzheimer’s Disease
